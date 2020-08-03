@@ -30,5 +30,5 @@ Aqui está uma captura de tela do menu de inicialização do Clonezilla Live:
 O primeiro é o modo padrão do Clonezilla Live. O padrão será o modo buffer de quadros com uma resolução de 800x600.
 Existem mais modos que você pode escolher na 2ª opção "Outros modos do Clonezilla live", por exemplo, 1024X768 ou 640x480, se desejar, como mostrado aqui:
 
-https://clonezilla.org/clonezilla-live/doc/01_Save_disk_image/images/ocs-01-b-sub-boot-menu.png
+![clonezzila2](https://clonezilla.org/clonezilla-live/doc/01_Save_disk_image/images/ocs-01-b-sub-boot-menu.png)
 
