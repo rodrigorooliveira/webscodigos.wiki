@@ -32,3 +32,17 @@ Existem mais modos que você pode escolher na 2ª opção "Outros modos do Clone
 
 ![clonezzila2](https://clonezilla.org/clonezilla-live/doc/01_Save_disk_image/images/ocs-01-b-sub-boot-menu.png)
 
+
+A opção "Configurações padrão, KMS" é para você usar o KMS (Kernel Configuração do modo) para sua placa gráfica. Se você tiver algum problema para usar o modo buffer de moldura da sua placa gráfica, você pode tentar.
+A opção "Clonezilla live (para a RAM. A mídia de inicialização pode ser removida posteriormente)" é a mesma função da 1ª, exceto quando a inicialização ao vivo do Clonezilla termina, todos os arquivos necessários são copiados para a memória. Portanto, você pode remover a mídia de inicialização (unidade flash CD ou USB).
+Se você não precisar do ambiente chinês ou japonês ou se o computador apresentar problemas no modo buffer de estrutura, você poderá escolher o "Clonezilla Live (sem framebuffer)" a clonar no ambiente inglês.
+A escolha, "Clonezilla live (modo à prova de falhas)", é para algo dar errado quando você não conseguir inicializar sua máquina, como o ACPI da sua máquina não é suportado no kernel.
+Se você deseja inicializar o sistema operacional local no seu disco rígido, pode escolher o "Sistema operacional local no disco rígido (se disponível)". Essa é uma função extra na mídia de inicialização que não tem nada a ver com o Clonezilla Live.
+A escolha, "FreeDOS", permite inicializar sua máquina no Free DOS . Essa é uma função extra na mídia de inicialização que não tem nada a ver com o Clonezilla Live.
+A opção "Teste de memória usando o Memtest86 +" é para teste de memória usando o Memtest86 + . Essa é uma função extra na mídia de inicialização que não tem nada a ver com o Clonezilla Live.
+A opção "Inicialização de rede via iPXE" é usada para executar uma inicialização de rede via iPXE. Se o seu computador não possui uma rede PXE, você pode usá-lo para inicializar a partir de uma rede. Essa é uma função extra na mídia de inicialização que não tem nada a ver com o Clonezilla Live.
+
+
+Aqui escolhemos o modo 800x600, depois de pressionar Enter, você verá o processo de inicialização do Debian Linux:
+
+![clonezilla3](https://clonezilla.org/clonezilla-live/doc/01_Save_disk_image/images/ocs-02-booting.png)
